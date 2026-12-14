@@ -1,0 +1,6 @@
+[
+  { "id": 1, "titulo": "Trote por intervalos", "duracion": 30, "categoria": "Cardio" },
+  { "id": 2, "titulo": "Fuerza de cuerpo completo", "duracion": 45, "categoria": "Fuerza" },
+  { "id": 3, "titulo": "Movilidad matinal", "duracion": 20, "categoria": "Flexibilidad" },
+  { "id": 4, "titulo": "HIIT quema calorías", "duracion": 25, "categoria": "Cardio" }
+]
